@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/normalize.css">
+    <link rel="stylesheet" href="style/style.css">
+    <title>Drink Cafe</title>
+</head>
+<body>
+    <header class="header">
+
+        <div class="contenedor">
+            <div class="barra">
+                <a class="logo" href="index.html">
+                    <h1 class="logo__nombre no-margin centrar_texto">Blog<span class="logo__bold">DeCafe</span></h1>
+                </a>
+
+                <nav class="navegacion">
+                    <a href="nosotros.html" class="navegacion__enlace">Nosotros</a>
+                    <a href="cursos.html" class="navegacion__enlace">Cursos</a>
+                    <a href="contacto.html" class="navegacion__enlace">Contactos</a>
+                </nav>
+            </div>
+        </div>
+
+
+        <div class="header__texto">
+            <h1 class="no-margin">Blog de cafe con consejos y cursos</h1>
+            <p class="no-margin">Aprende de los expertos con las mejores recetas y consejos 🤩</p>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <h3 class="centrar_texto">Contacto</h3>
+
+        <div class="contacto-bg"></div>
+        <form class="formulario">
+            <div class="campo">
+                <label class="campo__label" for="nombre">Nombre: </label>  <!--Para asistencia ponemos el for todo el mundo debe de tener acceso a tu pagina se le llama accesibilidad web-->
+                <input class="campo__field"
+                       type="text" 
+                       placeholder="Tu nombre" 
+                       id="nombre">  <!--Para que funcione debemos poner un id debe se 1 solo por pagina-->
+            </div>
+
+            <div class="campo">
+                <label class="campo__label" for="email">E-mail: </label>
+                <input class="campo__field"
+                       type="email" 
+                       placeholder="Tu email" 
+                       id="email">
+            </div>
+
+            <div class="campo">
+                <label class="campo__label" for="mensaje">Mensaje: </label>
+                <textarea class="campo__field campo__field--textarea""
+                          id="mensaje" 
+                          placeholder="Deja tu mensaje"></textarea>
+            </div>
+
+            <div class="campo">
+                <input  type="submit" value="Enviar" class="boton boton--primario">
+            </div>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor">
+            <div class="barra">
+                <a class="logo" href="index.html">
+                    <h1 class="logo__nombre no-margin centrar_texto">Blog<span class="logo__bold">DeCafe</span></h1>
+                </a>
+
+                <nav class="navegacion">
+                    <a href="nosotros.html" class="navegacion__enlace">Nosotros</a>
+                    <a href="cursos.html" class="navegacion__enlace">Cursos</a>
+                    <a href="contacto.html" class="navegacion__enlace">Contactos</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>
